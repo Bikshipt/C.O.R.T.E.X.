@@ -1,0 +1,32 @@
+# C.O.R.T.E.X. Requirements
+# Core voice processing
+SpeechRecognition==3.14.3
+pyaudio==0.2.14
+pyttsx3==2.99
+
+# Wake word detection
+pvporcupine==3.0.5
+
+# Configuration and utilities
+python-dotenv==1.1.1
+psutil==7.1.0
+pynput==1.8.1
+
+# GUI framework
+PyQt6==6.9.1
+
+# Web and API integration
+requests==2.32.5
+beautifulsoup4==4.13.5
+
+# AI and memory
+openai==1.108.0
+chromadb==1.1.0
+
+# Audio processing
+pygame==2.6.1
+
+# Additional utilities
+numpy>=1.21.0
+
+
